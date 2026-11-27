@@ -1274,13 +1274,13 @@
 					<key>CodecID</key>
 					<integer>283902517</integer>
 					<key>ConfigData</key>
-					<data>AZccMAGXHQEBlx6gAZcfkAGnHEABpx0QAacegQGnHwIBtxwgAbcdQAG3HgEBtx8BAbcMAgIXHBACFx0QAhceIQIXHwICFwwC</data>
+					<data>AaccUAGnHQABpx6gAacfkAG3HIABtx0QAbceEQG3HwEBtwwCAhccUAIXHRACFx4hAhcfAgIXDAI=</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
 					<key>LayoutID</key>
 					<integer>18</integer>
 					<key>WakeConfigData</key>
-					<data>AZcHIAGnByQBtwwCAhcMAg==</data>
+					<data>AacHJQG3DAICFwwC</data>
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
